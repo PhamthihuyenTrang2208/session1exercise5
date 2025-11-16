@@ -6,6 +6,7 @@ public class session1exsercise5{
   System.out.println("Hãy nhập vào tử số của phân số thứ nhất");
             int a = sc.nextInt();
             int b;
+            // kiểm tra mẫu số hợp lệ hay không //
             do{
             System.out.println("Hãy nhập vào mẫu số phân số thứ nhất");
              b = sc.nextInt();
@@ -14,6 +15,7 @@ public class session1exsercise5{
             System.out.println("Hãy nhập vào tử số của phân số thứ hai");
             int c = sc.nextInt();
             int d;
+            // kiểm tra mẫu số thứ hai//
             do{
                 System.out.println("Hãy nhập vào mẫu số phân số thứ hai");
                 d = sc.nextInt();
@@ -24,4 +26,4 @@ public class session1exsercise5{
 
             System.out.printf("Tính tổng của hai phân số  %d/%d và %d/%d là:%d/%d%n ",a,b,c,d, numabcd,productabcd); }}
     }
-    // không đóng scanner vì đề bai test nhiều case nên e để chạy loop tính được nhiều lượt, bài trước cũng để như vậy mà không dùng sc.close();//
+    // không đóng scanner vì đề bài test nhiều case nên e để chạy loop tính được nhiều lượt, bài trước cũng để như vậy mà không dùng sc.close();//
